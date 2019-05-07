@@ -1,4 +1,4 @@
-Welcome to the SimpsonsSearch wiki!
+Sammmlung von Informationen.. 
 
 * Dokumentation zur lucene Engine. 
    * https://lucenenetdocs.azurewebsites.net/
